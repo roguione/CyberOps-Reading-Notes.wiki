@@ -1,4 +1,4 @@
-Reading notes for the China Hack.....
+Reading notes for the China Hack.....  https://archive.ph/n3X0v
 
 
 1. How is a hardware hack different than a software hack?
