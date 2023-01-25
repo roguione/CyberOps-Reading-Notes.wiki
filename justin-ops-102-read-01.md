@@ -1,3 +1,5 @@
+Hacks can come from many different sources and have many different purposes. It is important to study cases in order to gain an idea and get a since of motives for different styles of hacking.
+
 # The China Spy Chip
 
 
