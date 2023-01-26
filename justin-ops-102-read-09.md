@@ -1,4 +1,4 @@
-Readings: Command Line Interface
+# Readings: Command Line Interface
 
 https://www.lifewire.com/command-prompt-2625840
 
@@ -12,7 +12,7 @@ What are some of the most commonly used commands?
 -Here are some of the more commonly used Command Prompt commands that are utilized in a variety of circumstances: chkdsk, copy, ftp, del, format, ping, attrib, net, dir, help, and shutdown.
 
 What is Windows Power Shell?
--PowerShell is a modern command shell that includes the best features of other popular shells. Unlikemost shells that only accept and return text, PowerShell accepts and returns .NET objects.
+-PowerShell is a modern command shell that includes the best features of other popular shells. Unlike most shells that only accept and return text, PowerShell accepts and returns .NET objects.
 
 What is Windows Terminal?
 -Windows Terminal is a terminal application from Microsoft. It only works with Windows 11 and Windows 10 . You might already know about Command Prompt and PowerShell, two command-line utilities that come with most versions of Windows.
