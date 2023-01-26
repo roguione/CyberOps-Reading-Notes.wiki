@@ -1,4 +1,4 @@
-Readings: SOHO Networking
+# Readings: SOHO Networking
 
 https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/
 
