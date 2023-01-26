@@ -1,4 +1,4 @@
-Readings: Startup Sequences and BIOS
+# Readings: Startup Sequences and BIOS
 
 1. https://www.learncomputerscienceonline.com/bios/
 
