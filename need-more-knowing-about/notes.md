@@ -5,4 +5,3 @@ Linux cmd line fluency
 Linux security tools
 network analysis 
 hardware forensics
-
