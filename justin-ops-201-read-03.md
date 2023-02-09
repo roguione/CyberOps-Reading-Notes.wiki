@@ -1,0 +1,6 @@
+Justin H
+2/8/23
+
+https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
+
+Coming from a back ground in diagnosing and troubleshooting, I always hated going behind a lazy tech or getting stuck deciphering his notes. A good ticketing system is a good way to insure issues are resolved in timely matter or passed to the correct person. A good tech knows how to use and submit tickets in a way that the tech behind them has a good starting point and understands the past issues. I liked a good ticket right up while working because I could determine a lot of times whether I was facing an equipment issue or user issue before approaching the job. In a world of tech a good trail of bread crumbs will a lot of times reveal good techs regardless of their field or department. But no matter how good the tech before me was, I was always start with the basics and work forward, unless I know or have seen the issue at hand, then I go straight to the source. The ability to replicate an issue is usually good until the replication is critical, a good tech will use the ticket system wisely and annotate with a "do not replicate, just don't," heres where I left off.
