@@ -28,5 +28,7 @@ What 3 high-level things does Wireshark accomplish?
 -Packet capture, Packet analysis, Network troubleshooting
 
 [osi vid](https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/)
+
 [data comm vid](https://www.professormesser.com/network-plus/n10-008/n10-008-video/data-communication/)
+
 [packets VID](https://www.youtube.com/watch?v=aD_yi5VjF78)
