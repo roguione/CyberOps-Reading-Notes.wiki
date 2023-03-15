@@ -2,6 +2,7 @@
 
 [block notation](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
 
+
 ## What is CIDR notation? a CIDR block?
    - Classless Inter-Domain Routing notation, method of representing IP addresses and their associated network prefixes in a compact format.
    - A CIDR block is a range of IP addresses that share the same network prefix
@@ -16,6 +17,7 @@
 ## How many IP addresses are in the CIDR block 10.0.0.0/24?[network seg](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
    -There are 256 IP addresses in the CIDR block 10.0.0.0/24, which represents all the IP addresses from 10.0.0.0 to 10.0.0.255.
 
+
 ## In your own words, describe network segmentation.
    - Network segmentation means dividing a network into smaller parts to make it easier to manage and more secure. Each part can have its own rules 
      and policies for accessing data and resources.
@@ -26,5 +28,7 @@
 ## Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
    - Measures taken to protect physical spaces, assets, and data. Examples include cameras, ID card scanners, locked doors, and biometrics.
 
+
 [subnet vid](https://www.professormesser.com/network-plus/n10-008/n10-008-video/classful-subnetting-n10-008/)
+
 [vlans](https://www.professormesser.com/network-plus/n10-008/n10-008-video/vlans-and-trunking-n10-008/)
