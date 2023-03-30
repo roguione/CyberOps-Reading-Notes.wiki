@@ -9,6 +9,7 @@
 - The fact that males had been playing on computers growing up contributed to the perception of computing as a male-dominated field. This perception discouraged women from pursuing computer science as a career and contributed to the decline of women in the field. Additionally, the marketing of personal computers to boys and men perpetuated gender stereotypes and reinforced the idea that computing was not a field for women. This gender imbalance in computing has had long-lasting effects on the industry and on society as a whole, as it has led to a lack of diversity in the development of technology and a failure to address the needs and perspectives of women and other underrepresented groups.
 
 [key tech company](https://informationisbeautiful.net/visualizations/diversity-in-tech/)
+
 [why diversity matters](https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/)
 
 ### Why diversity matters to your tech company?
